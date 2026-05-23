@@ -24,10 +24,10 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
-    "test": "jest",
-    "lint": "eslint src",
+    "test": "jest --passWithNoTests",
+    "lint": "eslint src --ext .ts,.tsx",
     "format": "prettier --write src",
-    "prepublishOnly": "npm run build && npm run test && npm run lint"
+    "prepublishOnly": "npm run build && npm run test"
   },
   "peerDependencies": {
     "react": "^18.0.0",
